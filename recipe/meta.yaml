@@ -1,4 +1,4 @@
-{% set version = "3.8.1" %}
+{% set version = "3.8.2" %}
 
 package:
   name: libsoup
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://gitlab.gnome.org/GNOME/libsoup/-/archive/{{ version }}/libsoup-{{ version }}.tar.gz
-  sha256: ba8a7b232debff8eb9aca894010499f0ae377c406f32e30a9a35d1cf06c29771
+  sha256: 161d91b8703e5488967709f19e45034f65f6d33caa2f244f17bf28468bf8ec1f
 
 build:
   number: 0
